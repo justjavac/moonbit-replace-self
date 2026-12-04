@@ -1,10 +1,10 @@
 name = "justjavac/replace_self"
 
-version = "0.1.6"
+version = "0.1.7"
 
 import {
   "moonbitlang/x@0.5.5",
-  "justjavac/ffi@0.2.4",
+  "moonbit-community/ffi@0.1.14",
 }
 
 readme = "README.mbt.md"

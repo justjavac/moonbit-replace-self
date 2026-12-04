@@ -5,6 +5,7 @@
 /// Discovery failures report missing runtime information such as the current
 /// executable path. `NativeFailure` wraps an operating-system specific failure
 /// message produced by the native shim.
+#derive(Eq, Debug)
 pub enum ReplaceSelfError {
   EmptyReplacementPath
   RelativeReplacementPath(String)
@@ -12,7 +13,7 @@ pub enum ReplaceSelfError {
   ExecutablePathUnavailable
   UnsupportedPlatform(Platform)
   NativeFailure(action~ : String, message~ : String)
-} derive(Eq, Debug)
+}
 
 ///|
 pub extend ReplaceSelfError with Eq::{equal, not_equal}

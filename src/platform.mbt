@@ -1,11 +1,12 @@
 ///|
 /// Supported host platforms for self-replacement operations.
+#derive(Eq, Debug)
 pub enum Platform {
   Windows
   MacOS
   Linux
   Unsupported
-} derive(Eq, Debug)
+}
 
 ///|
 pub extend Platform with Eq::{equal, not_equal}
