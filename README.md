@@ -32,7 +32,7 @@ Add the dependency to your `moon.mod`:
 
 ```moonbit
 import {
-  "justjavac/replace_self@0.1.3",
+  "justjavac/replace_self@0.1.8",
 }
 ```
 
